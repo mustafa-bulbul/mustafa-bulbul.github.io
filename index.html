@@ -5,14 +5,14 @@
 <title>Mustafa Bülbül — Video Kurgu ve AI Prodüksiyon</title>
 <meta name="description" content="Mustafa Bülbül’ün reklam, AI video, kurgu ve eğitim projelerinden seçkiler. Samsun, Türkiye.">
 <link rel="stylesheet" href="style.css?v=14">
-<link rel="stylesheet" href="concept/layout.css"></head>
+<link rel="stylesheet" href="concept/layout.css"><link rel="stylesheet" href="studio.css?v=2"></head>
 <body>
 <main>
 <section id="home">
 <video id="scene" src="media/reel.mp4?v=5" poster="media/hero15.jpg" muted autoplay loop playsinline aria-hidden="true"></video>
 <header>
 <a class="logo" href="#home" aria-label="Mustafa Bülbül"><svg viewBox="0 0 88 42" fill="currentColor" aria-hidden="true"><path d="M0 39 8 4h10l5 18L37 4h10l-8 35H28l4-17-11 13h-3l-4-13-4 17zm44 0L52 4h17c14 0 14 13 5 17 9 5 2 18-10 18zm13-8h7c5 0 6-6 1-6h-7zm3-14h6c5 0 6-5 2-5h-7z" fill-rule="evenodd"/><circle fill="var(--accent)" cx="82" cy="35" r="4"/></svg></a>
-<nav id="nav"><a href="#process" data-en="Inside the edit">Kurgunun içinde</a><a href="#expertise" data-en="Expertise">Uzmanlıklarım</a><a href="#work" data-en="Work">İşlerim</a><a href="#about" data-en="About">Hakkımda</a><a href="#experience" data-en="Experience">Deneyim</a></nav>
+<nav id="nav"><a href="#process" data-en="Inside the edit">Kurgunun içinde</a><a href="#lab" data-en="AI scenes">AI sahneler</a><a href="#expertise" data-en="Expertise">Uzmanlıklarım</a><a href="#work" data-en="Work">İşlerim</a><a href="#voice" data-en="Education">Eğitim</a><a href="#about" data-en="About">Hakkımda</a><a href="#experience" data-en="Experience">Deneyim</a></nav>
 <div class="lang"><button id="tr" lang="tr">TR</button><button id="en" lang="en">EN</button></div>
 <a class="contact" href="#contact"><span data-en="Contact">İletişim</span> ↗</a><button id="menu" aria-controls="nav" aria-expanded="false">☰</button>
 </header>
@@ -36,7 +36,15 @@
 <div id="process">
 <div class="reference"><div><strong data-en="İGA Istanbul Airport × JETEX">İGA İstanbul Havalimanı × JETEX</strong><p data-en="AI prompt engineer on the terminal launch film · Volgen AI">Terminal açılış filmi · AI prompt mühendisi · Volgen AI</p></div><a href="https://www.youtube.com/watch?v=oAcXxwxb2PA" target="_blank" rel="noopener" data-en="Watch the film and check credits ↗">Filmi ve künyeyi gör ↗</a></div>
 <section class="wrap"><h2 data-en="Inside the edit">Kurgunun içinde</h2>
-<div class="filmSelect"></div><div class="caseBody"><div class="caseScreen"><video id="caseFilm" controls playsinline preload="metadata"></video></div><div class="caseInfo"></div></div></section></div>
+<div class="console"><div class="editbar"><span class="editmark" aria-hidden="true">◩</span><span data-en="Sequences">Sekanslar</span><div class="filmSelect"></div></div><div class="caseBody"><div class="caseScreen"><video id="caseFilm" controls playsinline preload="metadata"></video></div><div class="caseInfo"></div></div>
+<div class="mix"><div class="meters"><output id="position"></output><div id="numbers"></div></div>
+<div class="rails"><div class="tags"><b>V1</b><b>A1</b></div><div class="scrub"><div id="frames"></div><canvas id="sound" width="1600" height="72"></canvas><div id="cursor"></div><input id="scan" type="range" min="0" max="100" step="0.01" value="0" data-en-label="Sequence playhead" aria-label="Sekansı ileri veya geri sar"></div></div></div></div></section></div>
+<section id="lab" class="wrap">
+<video muted playsinline loop preload="none" id="shot" poster="media/hero7.jpg"></video>
+<div class="labtop"><h2 data-en="Directing with AI">Yapay zekâyla sahne tasarımı</h2><button id="hold"></button></div>
+<div class="labbase"><div class="prompt"><div class="prompthead"><span data-en="Sample prompt">Örnek sahne komutu</span><span id="shotname"></span></div><p id="script"></p>
+<div class="promptfoot"><span id="direction"></span><button id="viewshot" data-en="Watch the film ↗">Filmi izle ↗</button></div></div><div id="looks"></div></div>
+</section>
 <section id="expertise" class="wrap">
 <h2 data-en="What I do">Uzmanlıklarım</h2>
 <div class="studio"><div id="disciplines"></div><div class="monitor">
@@ -44,7 +52,14 @@
 <div class="samplelabel"><strong id="sampletitle"></strong><button id="watch" data-en="Watch full film ↗">Filmin tamamını izle ↗</button></div>
 </div></div>
 </section>
-<section id="work" class="wrap"><div class="row"><h2 id="workTitle">Seçili işler</h2><button id="all"></button></div><div id="filters"></div><div id="grid"></div></section>
+<section id="work" class="wrap"><div class="row"><h2 id="workTitle">Seçili işler</h2><button id="all"></button></div><div class="library"><div id="filters"></div><div class="modes"><button id="tiles" aria-pressed="true"><svg viewBox="0 0 20 20"><path d="M1 1H9V9H1ZM11 1H19V9H11ZM1 11H9V19H1ZM11 11H19V19H11Z"/></svg><span data-en="Covers">Kapaklar</span></button><button id="rows" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M1 2H19V5H1ZM1 9H19V12H1ZM1 16H19V19H1Z"/></svg><span data-en="List">Liste</span></button></div></div><div id="grid"></div></section>
+<section class="wrap" id="voice">
+<h2 data-en="Editing the spoken word">Konuşma ve eğitim kurgusu</h2>
+<div class="voicerow"><div><h3>Practischooly</h3><p data-en="I co-founded Practischooly in 2022 and edited every training video on the platform. I cut back and forth between the instructor and the demonstration, leaving enough time to follow each step before moving on.">2022’de kurucu ortağı olduğum Practischooly’deki tüm eğitim videolarını ben kurguladım. Eğitmenin anlattığı adımla ekrandaki uygulamayı eşleştiriyor, izleyicinin işlemi takip edebilmesi için her adımda yeterli süre bırakıyorum.</p>
+<a href="https://practischooly.com/" target="_blank" rel="noopener" data-en="Explore the courses ↗">Eğitimleri incele ↗</a></div>
+<button id="course"><img loading="lazy" src="concept/3-0.jpg" alt=""><span data-en="Play Directing 101">Yönetmenlik 101’i izle</span><time>00:39</time></button></div>
+<div class="voicerow genetics"><div><h3>Genetiks Global</h3><p data-en="I edited six educational YouTube videos filmed for Genetiks Global. When editing expert interviews, I keep the context of each answer intact and give unfamiliar terms room to register.">Genetiks Global için çektiğimiz altı bilgilendirici YouTube videosunun kurgusunu üstlendim. Uzman anlatımlarında yanıtın bağlamını korumaya, teknik bir terimden sonra izleyiciye düşünme payı bırakmaya dikkat ediyorum.</p>
+<div class="genpic"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/0ov627sXRgk/hqdefault.jpg"></div></div><div id="genlist"></div></div></section>
 <section id="about" class="wrap">
 <div class="bio">
 <div class="bio-photo">
@@ -59,7 +74,7 @@
 <p class="lead" data-en="I’m Mustafa Bülbül, a video editor and AI producer. I can take a film from the first line of a brief to the final cut, or join a team to create the shots a story needs.">Ben Mustafa Bülbül. Video editörü ve AI prodüktörüyüm. Bir fikri senaryoya, senaryoyu yayına hazır bir filme dönüştürüyorum. Bazen tüm prodüksiyonu üstleniyor, bazen de ekibin ihtiyaç duyduğu sahneleri yapay zekâyla üretiyorum.</p>
 <p data-en="I began my career on commercial sets, managing production on set for a Riot commercial and New Year videos for YouTube. Four years in the edit have shaped how I work on set and with AI. Before I create a shot, I think about where the viewer’s eye will go and how the next shot will pick up that movement.">Reklam setlerinde başladım. Riot reklam filmi ve YouTube yılbaşı videolarında set amirliği yaptım. Dört yıllık kurgu deneyimim bana daha çekim başlamadan filmi zihnimde kurgulamayı öğretti. Kadrajda izleyicinin gözü nereye gidecek? Bir sonraki planda o hareketi nasıl sürdüreceğim? Görüntüyü tasarlarken bu sorulara cevap arıyorum.</p>
 <p data-en="For the past three years, I’ve used AI to design characters and environments, direct movement and create digital presenters. I build a storyboard from the brief, then use visual references to keep the characters, light and setting consistent across shots. In the edit, I bring those shots together with live footage, dialogue and music.">Üç yıldır yapay zekâyla karakterler, mekânlar ve dijital sunucular üretiyorum. Markanın anlatmak istediği fikri senaryoya döküyor, sahneleri storyboard ve görsel referanslarla planlıyorum. Her planda karakterin, ışığın ve mekânın tutarlılığına dikkat ediyorum. Kurguda bu görüntüleri gerçek çekimlerle, diyaloglarla ve müzikle bir araya getiriyorum.</p>
-<p data-en="As a co-founder of Practischooly, I also edit educational content. In a commercial, I might hold a product detail for one extra beat. In a lesson, I make that same timing decision so the viewer can follow a step on screen before the instructor moves on.">Kurucu ortağı olduğum Practischooly’de eğitim içerikleri de hazırlıyorum. Bir reklamda ürünün dokusunu hissettirmek için yakın planı bir an daha tutarım. Bir eğitimde ise o süreyi, izleyicinin anlatılan adımı ekranda takip edebilmesi için bırakırım.</p>
+<p data-en="I edited every course video on Practischooly, the platform I co-founded, and six expert videos for Genetiks Global. In both formats, the challenge is knowing when to cut to an example and when to stay with the speaker.">Kurucu ortağı olduğum Practischooly’nin tüm eğitim videolarını ve Genetiks Global için çektiğimiz altı uzman anlatımını kurguladım. Bu işlerde bir örneğe ne zaman geçeceğim kadar, hangi anda konuşmacının yüzünde kalacağım da anlatımın gücünü belirliyor.</p>
 <div class="bio-actions"><a class="download" download href="Mustafa-Bulbul-TR.pdf" data-en="Download CV ↓">CV’yi indir ↓</a><a href="#contact" data-en="Get in touch ↗">İletişime geç ↗</a></div>
 </div></div>
 <div id="tools"></div>
@@ -69,4 +84,4 @@
 <a href="mailto:mustafabulbul55@gmail.com">mustafabulbul55@gmail.com ↗</a><a href="tel:+905301777103">+90 530 177 71 03</a><a class="up" href="#home" data-en="Back to top ↑">Başa dön ↑</a></footer>
 </main>
 <dialog aria-labelledby="filmName"><button id="close">×</button><video controls playsinline></video><div class="caption"><h3 id="filmName"></h3><p></p></div></dialog>
-<script src="concept/main.js"></script><script src="concept/cases.js"></script></body></html>
+<script src="editor.js?v=2"></script><script src="concept/cases.js"></script><script src="signals.js"></script><script src="studio.js?v=2"></script></body></html>
