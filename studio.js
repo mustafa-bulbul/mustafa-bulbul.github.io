@@ -37,7 +37,7 @@ function describe(){
  clearInterval(timer);const [id,p,d]=prompts[pick],txt=t(p);
  $('#shotname').textContent=projects[id][0];$('#direction').textContent=t(d);
  const line=$('#script');line.textContent=txt;line.setAttribute('aria-label',txt);
- if(shown&&!stop&&!reduced.matches){let k=0;line.textContent='';timer=setInterval(()=>{k+=3;line.textContent=txt.slice(0,k);if(k>=txt.length)clearInterval(timer)},28)}
+ if(shown&&!stop&&!reduced.matches){let k=0;line.textContent='';timer=setInterval(()=>{k+=4;line.textContent=txt.slice(0,k);if(k>=txt.length)clearInterval(timer)},28)}
 }
 function choose(i){
  pick=i;const [id]=prompts[i];
@@ -49,12 +49,14 @@ $('#hold').onclick=()=>{stop=!stop;playback();if(stop)describe()};
 $('#viewshot').onclick=()=>play(prompts[pick][0]);
 $('#course').onclick=()=>play(3);
 dialog.addEventListener('close',playback);player.addEventListener('play',playback);
-new IntersectionObserver(([e])=>{shown=e.isIntersecting;if(shown)choose(pick);else playback()},{threshold:.18}).observe(lab);
+new IntersectionObserver(([e])=>{shown=e.isIntersecting&&e.intersectionRatio>=.45;if(shown)choose(pick);else playback()},{threshold:.45}).observe(lab);
 new IntersectionObserver(([e])=>{if(!e.isIntersecting)scene.pause();else resumeScene()}).observe($('#home'));
 function language(){
  scan.setAttribute('aria-label',t('Sekansı ileri veya geri sar|Sequence playhead'));
- $('#genlist').replaceChildren();
- ids.forEach((id,i)=>{const a=document.createElement('a');a.href='https://www.youtube.com/watch?v='+id;a.target='_blank';a.rel='noopener';a.innerHTML='<time>0'+(i+1)+'</time><span>'+t(topics[i])+'</span><b>↗</b>';
+ const help=document.createElement('p');
+ help.className='genHelp';help.textContent=t('Videoyu YouTube’da açmak için başlığa tıkla.|Select a title to watch the video on YouTube.');
+ $('#genlist').replaceChildren(help);
+ ids.forEach((id,i)=>{const a=document.createElement('a');a.href='https://www.youtube.com/watch?v='+id;a.target='_blank';a.rel='noopener';a.innerHTML='<time>0'+(i+1)+'</time><span>'+t(topics[i])+'</span><b>▶ '+t('İzle|Watch')+' ↗</b>';
  a.onfocus=a.onmouseenter=()=>{const img=$('.genpic img');img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';$('#genlist').querySelectorAll('a').forEach(x=>x.classList.toggle('over',x===a))};$('#genlist').append(a)});
  describe();playback()
 }
